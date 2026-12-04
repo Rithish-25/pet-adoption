@@ -72,10 +72,11 @@ const PetDetails = () => {
       <div className="pet-details-card">
         <div className="pet-image">
           <img 
-            src={pet.imageUrl || 'https://via.placeholder.com/400x300?text=No+Image'} 
+            src={pet.imageUrl || '/images/pets/placeholder.svg'} 
             alt={pet.name} 
             onError={(e) => {
-              e.target.src = 'https://via.placeholder.com/400x300?text=No+Image';
+              e.target.onerror = null;
+              e.target.src = '/images/pets/placeholder.svg';
             }}
           />
           <span className={`status-badge ${pet.status.toLowerCase()}`}>{pet.status}</span>

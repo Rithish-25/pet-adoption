@@ -1,25 +1,38 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
-const PetImage = ({ src, alt, className, fallbackSrc = '/images/pets/placeholder.svg', width = '100%', height = 'auto', ...props }) => {
+const PetImage = ({ src, alt, className, fallbackSrc = '/images/pets/placeholder.svg', width = '100%', height = '100%', ...props }) => {
   const [imageError, setImageError] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
+  useEffect(() => {
+    setImageError(false);
+    setIsLoading(true);
+  }, [src]);
+
   const handleImageLoad = () => {
     setIsLoading(false);
-    setImageError(false);
   };
 
   const handleImageError = () => {
     setIsLoading(false);
-    setImageError(true);
+    if (!imageError) {
+      setImageError(true);
+    }
   };
 
-  const imageSrc = imageError ? fallbackSrc : src;
+  const imageSrc = !src || imageError ? fallbackSrc : src;
 
   return (
-    <div className={`pet-image-container ${className || ''}`} {...props}>
+    <div
+      className={`pet-image-container ${className || ''}`}
+      style={{ width: '100%', height: height === 'auto' ? 'auto' : height, position: 'relative' }}
+      {...props}
+    >
       {isLoading && (
-        <div className="image-loading">
+        <div
+          className="image-loading"
+          style={{ position: 'absolute', inset: 0, zIndex: 1 }}
+        >
           <div className="loading-spinner"></div>
         </div>
       )}
@@ -28,14 +41,15 @@ const PetImage = ({ src, alt, className, fallbackSrc = '/images/pets/placeholder
         alt={alt}
         onLoad={handleImageLoad}
         onError={handleImageError}
-        className={`pet-image ${isLoading ? 'hidden' : ''}`}
+        className="pet-image"
         style={{
-          display: isLoading ? 'none' : 'block',
+          display: 'block',
           width: width,
           height: height,
           objectFit: 'cover',
           borderRadius: '8px',
-          transition: 'transform 0.3s ease'
+          opacity: isLoading ? 0 : 1,
+          transition: 'opacity 0.25s ease, transform 0.3s ease'
         }}
       />
     </div>

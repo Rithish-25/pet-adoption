@@ -157,7 +157,7 @@ const PetListings = () => {
           <FaSearch className="search-icon" />
           <input
             type="text"
-            placeholder="Search pets by name, breed, species, location, or description..."
+            placeholder="Search by name, breed, or location"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             className="search-input"
@@ -273,7 +273,7 @@ const PetListings = () => {
                 overflow: 'hidden'
               }}>
                 <img 
-                  src={pet.imageUrl || 'https://via.placeholder.com/400x300?text=No+Image+Available'} 
+                  src={pet.imageUrl || '/images/pets/placeholder.svg'} 
                   alt={pet.name}
                   style={{
                     width: '100%',
@@ -281,7 +281,8 @@ const PetListings = () => {
                     objectFit: 'cover'
                   }}
                   onError={(e) => {
-                    e.target.src = 'https://via.placeholder.com/400x300?text=Image+Not+Available';
+                    e.target.onerror = null;
+                    e.target.src = '/images/pets/placeholder.svg';
                   }}
                 />
               </div>

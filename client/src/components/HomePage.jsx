@@ -62,7 +62,15 @@ const HomePage = () => {
         <div className="pets-grid">
           {featuredPets.map((pet) => (
             <div key={pet.id} className="pet-card">
-              <img src={pet.image} alt={pet.name} className="pet-image" />
+              <img
+                src={pet.image}
+                alt={pet.name}
+                className="pet-image"
+                onError={(e) => {
+                  e.target.onerror = null;
+                  e.target.src = '/images/pets/placeholder.svg';
+                }}
+              />
               <div className="pet-info">
                 <h3 className="pet-name">{pet.name}</h3>
                 <p className="pet-details">

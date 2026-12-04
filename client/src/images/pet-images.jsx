@@ -90,17 +90,17 @@ export const petImages = {
   },
   rabbits: {
     hollandLop: {
-      main: 'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
+      main: 'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format',
       gallery: [
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format'
+        'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format',
+        'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format'
       ]
     },
     netherlandDwarf: {
-      main: 'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
+      main: 'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format',
       gallery: [
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format'
+        'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format',
+        'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format'
       ]
     }
   },
@@ -122,33 +122,33 @@ export const petImages = {
   },
   hamsters: {
     syrian: {
-      main: 'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
+      main: 'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format',
       gallery: [
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format'
+        'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format',
+        'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format'
       ]
     },
     dwarf: {
-      main: 'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
+      main: 'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format',
       gallery: [
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format'
+        'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format',
+        'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format'
       ]
     }
   },
   guineaPigs: {
     american: {
-      main: 'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
+      main: 'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format',
       gallery: [
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format'
+        'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format',
+        'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format'
       ]
     },
     abyssinian: {
-      main: 'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
+      main: 'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format',
       gallery: [
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format',
-        'https://images.unsplash.com/photo-1584553421349-3557473bed79?w=400&h=300&fit=crop&auto=format'
+        'https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400&h=300&fit=crop&auto=format',
+        'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400&h=300&fit=crop&auto=format'
       ]
     }
   },
